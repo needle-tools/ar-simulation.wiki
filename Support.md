@@ -1,0 +1,5 @@
+- Unity 2019.3 and above
+- AR Foundation 3 and above
+- Support for: Device Simulator
+- Support for: New Input System
+- Support for: URP
