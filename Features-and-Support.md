@@ -1,10 +1,10 @@
 ## Features
 
-| Feature | supported|
+| Feature | |
 | -- | -- |
 | Plane Tracking | ✔️ |
 | Touch Input | ✔️ |
-| Simulated Environments | (✔️)<sup><a href="#comparison-table-sup-2">2</a></sup> |
+| Simulated Environments | (✔️) |
 | Device Simulator | ✔️ |
 | Point Clouds | ✔️ |
 | Image Tracking | ✔️ |
