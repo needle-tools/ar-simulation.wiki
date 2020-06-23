@@ -11,6 +11,7 @@
 | Light Estimation<br>Spherical Harmonics | ✔️ |
 | Anchors | ✔️ |
 | Meshing | (✔️) |
+| Camera Image Rendering | (✔️) |
 | Face Tracking | ❌ |
 | Object Tracking | ❌ |
 | Human Segmentation | ❌ |
